@@ -1,0 +1,129 @@
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  text-transform: capitalize;
+}
+ul{
+  background-color: rgb(204, 239, 199);
+  color: black;
+  display: flex;
+  justify-content: center;
+}
+ul li{
+  padding: 20px;
+}
+ul li:hover{
+  background-color: pink;
+  color: white;
+}
+ul li:hover .dd{
+  display: block;
+  position: absolute;
+}
+.dd ul{
+  display: block;
+  padding: 8px;
+  margin-top: 20px;
+  margin-left: -20px; 
+}
+.dd{
+  display: none;
+}
+.dd1{
+  display: none;
+}
+.dd ul li:hover .dd1{
+  display: block;
+  position: absolute;
+  margin-left: 84px;
+  margin-top: -8px;
+}
+.login{
+  display: none;
+}
+ul li:hover .login{
+  height: 40%;
+  border: 1px solid rgba(0, 0, 0, 0.253);
+  width: 20%;
+  background-color: white;
+  position: absolute;
+  margin-top: 19px ;
+  margin-left: -10px;
+  display: block;
+}
+.login form{
+  display: grid;
+  font-size: 18px;
+  padding: 25px;
+  /* display: block; */
+  color: black;
+}
+
+.login label,input{
+  height: 40px;
+  line-height: 50px;
+  width: 315px;
+  border-radius: 5px;
+  
+}
+#margin{
+  margin-top: 15px;
+}
+.login a,p{
+  color: rgb(48, 175, 29);
+  line-height: 5px;
+}
+.login p{
+  color: black;
+}
+
+#login{
+  background-color: rgb(127, 196, 117);
+  border: none;
+  color: white;
+  font-weight: 400;
+  font-size: 18px;
+  position: relative;
+  top: 15px;
+  height: 43px;
+  width: 321px;
+  cursor: pointer;
+  border-radius: 5px;
+
+}
+
+#ab {
+  position: absolute;
+  right: 15px;
+  /* margin-bottom: 20px; */
+}
+
+.line{
+  height: 1px;
+  width: 90%;
+  margin: 0px auto;
+  background-color: rgba(52, 48, 48, 0.527);
+  position: absolute;
+  top: 49px;
+  /* right: 5px; */
+}
+#check{
+  height: 15px;
+  position: relative;
+  top: 50px;
+  right: 150px;
+}
+#check1{
+  position: relative;
+  right: -19px;
+  bottom: -18px;
+}
+#pass{
+  text-align: right;
+}
+#btn{
+  margin-right: 50px;
+
+}

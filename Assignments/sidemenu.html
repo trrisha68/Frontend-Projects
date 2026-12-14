@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nav-bar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-transform: capitalize;
+            list-style: none;
+            text-decoration: none;
+            justify-content: space-between;
+        }
+
+        body {
+            background-image: url(https://www.pixelstalk.net/wp-content/uploads/images6/Minimalist-Desktop-Wallpaper-HD-Free-download.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            height: 800px;
+            width: 100%;
+        }
+
+        a {
+            color: #fff;
+            font-size: 20px;
+
+        }
+
+        a:hover {
+            color: rgba(4, 126, 171, 0.795);
+        }
+        
+        header {
+            position: relative;
+            padding: 0 35px;
+        }
+        
+        .navbar {
+            width: 100%;
+            height: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            
+        }
+        
+        .navbar .logo a {
+            font-size: 25px;
+            font-weight: bold;
+        }
+        
+        .navbar .links {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .navbar .toggle-btn {
+            color: #fff;
+            font-size: 20px;
+            cursor: pointer;
+            display: none;
+            /* padding: 10px 20px; */
+        }
+        
+        .action-btn {
+            background-color: rgba(4, 111, 150, 0.795);
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            outline: none;
+            border-radius: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: scale 0.2 ease;
+        }
+        
+        .action-btn:hover {
+            color: #fff;
+            scale: 0.95;
+        }
+        
+        .action-btn:active {
+            scale: 0.95;
+        }
+        
+        .action-btn1 {
+            background-color: rgba(4, 111, 150, 0.795);
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            outline: none;
+            border-radius: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: scale 0.2 ease;
+        }
+        
+        .action-btn1:hover {
+            color: #fff;
+            scale: 0.95;
+        }
+        
+        .action-btn1:active {
+            scale: 0.95;
+        }
+        
+        /* dropdown */
+        .dp {
+            display: none;
+            position: absolute;
+            height: 0;
+            right: 30px;
+            top: 60px;
+            width: 300px;
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border-radius: 10px;
+            overflow: hidden;
+            transition: height 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .dp.open {
+            height: 280px;
+        }
+        
+        .dp li {
+            padding: 10px;
+            margin: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .dp .action-btn1 {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        
+        section#hero {
+            height: calc(100vh - 60px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+        
+        #hero h1 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+        
+        #hero p {
+            font-size: 18px;
+        }
+        .theme i{
+            color: black;
+            font-size: 24px;
+            text-align: right;
+            
+            
+        }
+        
+        /* responsive design */
+
+        @media (max-width:992px) {
+
+            .navbar .links,
+            .navbar .action-btn {
+                display: none;
+
+            }
+
+            .navbar .toggle-btn {
+                display: block;
+            }
+
+            .dp {
+                display: block;
+            }
+            body{
+                
+                
+                height: 1050px;
+            }
+        }
+
+
+        @media (max-width:537px) {
+            .dp {
+                left: 22px;
+                width: unset;
+            }
+        }
+    </style>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo"><a href="#">Web dev creative</a></div>
+            <ul class="links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Services</a></li>
+            </ul>
+            <a href="#" class="action-btn">Get Started</a>
+            <div class="theme">
+                <i class="fa-regular fa-moon" id="dark"></i>
+                
+            </div>
+            <div class="toggle-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="dp ">
+
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#" class="action-btn1">Get Started</a></li>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="hero">
+            <h1>Welcome</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </section>
+    </main>
+    <script>
+        // menu bar opening and closing
+        const toggleBtn = document.querySelector(".toggle-btn");
+        const toggleBtnIcon = document.querySelector(".toggle-btn i");
+        const drop = document.querySelector(".dp");
+
+        toggleBtn.onclick = function () {
+            drop.classList.toggle('open')
+            const isOpen = drop.classList.contains('open');
+
+            toggleBtnIcon.classList = isOpen
+                ? 'fa-solid fa-xmark'
+                : 'fa-solid fa-bars'
+        }
+
+        // changing theme icon
+        const tog=document.querySelector(".theme");
+        const togIcon=document.querySelector(".theme i");
+        const menu=document.querySelector(".navbar");
+
+        tog.onclick = function(){
+            menu.classList.toggle('open');
+
+            const isOpen= menu.classList.contains('open')
+
+            togIcon.classList=isOpen
+            ? 'fa-regular fa-sun'
+            : 'fa-regular fa-moon'
+        }
+        
+        // changing theme light to dark
+        let theme=document.querySelector(".theme");
+        console.log(theme);
+        let currcol="light";
+
+        theme.addEventListener("click",() =>{
+            if (currcol=="light"){
+                currcol="dark";
+                document.querySelector("body").style.backgroundImage='url("https://wallpaperaccess.com/full/830937.png")';
+            }
+            else{
+                currcol='light';
+                document.querySelector("body").style.backgroundImage='url("https://www.pixelstalk.net/wp-content/uploads/images6/Minimalist-Desktop-Wallpaper-HD-Free-download.jpg")';
+            }
+            console.log(currcol);
+        });
+
+
+    </script>
+</body>
+
+</html>
